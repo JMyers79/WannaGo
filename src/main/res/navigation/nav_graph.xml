@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.wannago.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Same Fragment class, different Firestore collection -->
+    <fragment
+        android:id="@+id/nav_wanna_go"
+        android:name="com.example.wannago.ui.map.LocationsFragment"
+        android:label="@string/menu_wanna_go"
+        tools:layout="@layout/fragment_locations">
+        <argument
+            android:name="collectionName"
+            android:defaultValue="wannaGo"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_been_there"
+        android:name="com.example.wannago.ui.map.LocationsFragment"
+        android:label="@string/menu_been_there"
+        tools:layout="@layout/fragment_locations">
+        <argument
+            android:name="collectionName"
+            android:defaultValue="beenThere"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

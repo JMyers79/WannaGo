@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "780803759140",
+    "project_id": "wannago-b09fe",
+    "storage_bucket": "wannago-b09fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780803759140:android:3ed7072bc8424d77030cb1",
+        "android_client_info": {
+          "package_name": "com.example.wannago"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD_MnsqFndojQZHkywIjR_v_wXOys28K0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

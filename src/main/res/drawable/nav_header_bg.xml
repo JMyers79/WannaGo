@@ -1,0 +1,27 @@
+<!-- Illustrated landscape used as the drawer header image and home banner -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="176dp"
+    android:viewportWidth="360"
+    android:viewportHeight="176">
+    <!-- sky -->
+    <path
+        android:fillColor="#4DB6AC"
+        android:pathData="M0,0h360v176h-360z" />
+    <!-- sun -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M290,48m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <!-- back hills -->
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M0,118 Q60,70 130,108 T260,92 T360,102 V176 H0 Z" />
+    <!-- road -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M200,176 Q215,140 250,122 L258,124 Q228,145 222,176 Z" />
+    <!-- front hills -->
+    <path
+        android:fillColor="#00796B"
+        android:pathData="M0,150 Q90,112 180,142 T360,132 V176 H0 Z" />
+</vector>

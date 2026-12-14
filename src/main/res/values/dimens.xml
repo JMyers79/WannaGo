@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Space kept around the markers when the map zooms to fit all points -->
+    <dimen name="map_bounds_padding">64dp</dimen>
+</resources>

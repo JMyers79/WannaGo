@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <!-- IDs must match the destination IDs in nav_graph.xml -->
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_wanna_go"
+            android:icon="@drawable/ic_place"
+            android:title="@string/menu_wanna_go" />
+        <item
+            android:id="@+id/nav_been_there"
+            android:icon="@drawable/ic_flag"
+            android:title="@string/menu_been_there" />
+    </group>
+</menu>
